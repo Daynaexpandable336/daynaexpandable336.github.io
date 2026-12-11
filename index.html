@@ -1,2 +1,387 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Maison Aurelle | Dubai</title><link href="assets/style.css" rel="stylesheet"/></head><body class="public-site"><header><a class="brand" href="#home">MAISON<span>AURELLE.</span></a><nav><a href="#treatments">Treatments</a><a href="#concierge">Concierge</a><a href="#shop">Boutique</a><a href="#membership">Privé</a><a href="#booking">Reserve</a><a href="admin.html">Management</a></nav><a class="contact-link" href="https://projects.auriacoresolns.com/contact.html" rel="noopener" target="_blank">Request a similar website</a></header><main><aside class="demo-banner">Portfolio demonstration · No real bookings, payments or memberships. Use sample data only.</aside><section class="hero" id="home"><div><small>DUBAI / WELLNESS HOUSE / 01</small><h1>Make time<br/>for yourself.</h1><p>Personal rituals, considered care and quiet moments.</p><a class="btn" href="#concierge">Find your ritual ↗</a></div><img alt="Relaxing spa setting" src="assets/hero.jpg"/></section><aside class="intro-strip"><span>01 / CONSIDERED CARE</span><span>02 / PERSONAL RITUALS</span><span>03 / TIME WELL SPENT</span></aside><section class="dark" id="concierge"><small>01 / PERSONAL CONCIERGE</small><h2>Your personal wellness concierge.</h2><p>Choose your preferences for a tailored selection from our treatment menu.</p><div class="fields"><label>Experience<select id="goal"><option>Relaxation</option><option>Beauty care</option><option>Body rituals</option></select></label><label>Available minutes<input id="minutes" min="30" type="number" value="120"/></label><label>Budget (AED)<input id="budget" min="0" type="number" value="900"/></label><button id="recommend">Find my ritual</button></div><div aria-live="polite" id="recommendation"></div></section><section id="treatments"><small>02 / THE TREATMENT EDIT</small><h2>Care, on your terms.</h2><div class="fields"><label>Category<select id="filter"><option>All</option><option>Facials</option><option>Massage</option><option>Body rituals</option><option>Nails</option><option>Hair</option></select></label><label>Maximum AED<input id="maxprice" min="0" type="number" value="1000"/></label></div><div class="cards" id="catalog"></div></section><section class="split" id="booking"><div><small>03 / YOUR RESERVATION</small><h2>Compose your visit.</h2><div id="package"></div></div><form id="bookingForm"><p class="booking-note">Reserve as a guest. Please do not enter personal information.</p><label>Therapist<select id="therapist"></select></label><label>Date<input id="date" required="" type="date"/></label><label>Available time<select id="slot" required=""></select></label><button>Simulate reservation</button><button id="wa" type="button">Open WhatsApp</button><p id="bookingStatus" role="status"></p><p>For a real website or booking system, <a href="https://projects.auriacoresolns.com/contact.html">contact Auriacore Solutions</a>.</p></form></section><section id="shop"><small>04 / THE BOUTIQUE</small><h2>Take the ritual home.</h2><div class="cards" id="products"></div><div id="cart"></div><button id="checkout">Simulate order</button><button id="shopwa">Open WhatsApp</button><p id="orderStatus" role="status"></p></section><section class="split" id="gifts"><div><small>05 / GIFTING</small><h2>A moment worth giving.</h2><form id="giftForm"><label>Value (AED)<select id="giftValue"><option>250</option><option>500</option><option>1000</option></select></label><label>Recipient alias<input id="recipient" maxlength="50" readonly="" required="" value="Guest"/></label><label>Message<input id="message" maxlength="120" readonly="" value="Enjoy a moment of calm."/></label><button>Create voucher</button></form></div><div class="dark voucher" id="voucher">MAISON AURELLE<br/><h2>Gift of time.</h2><p>Your voucher will appear here.</p></div></section><section class="dark" id="membership"><small>06 / AURELLE PRIVÉ</small><h2>Return to yourself.</h2><div class="privileges"><article><small>01 / CLASSIC</small><h3>Every visit counts.</h3><p>Earn one point per AED 10 in completed treatments.</p></article><article><small>02 / GOLD</small><h3>More time for you.</h3><p>Reach 100 points to unlock Gold status.</p></article></div><a class="btn" href="#booking">Plan your next visit</a><p>Illustrative membership rules only. No points or membership accounts are issued.</p></section><section class="split"><div><small>07 / DUBAI</small><h2>Visit the house.</h2><img alt="Concept spa exterior" class="facility" src="assets/facility.jpg"/><p>Dubai, UAE · Monday–Saturday 09:00–21:00 · Sunday 10:00–20:00</p></div><div class="location-card"><small>LOCATION CONCEPT</small><h3>Dubai, United Arab Emirates</h3><p>Illustrative location, not a verified spa address.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Dubai%2C%20UAE" rel="noopener" target="_blank">Explore Dubai map</a></div></section></main><footer class="site-footer"><div class="footer-lead"><div><small>THE AURELLE EXPERIENCE</small><h2>Make space for calm.</h2></div><a class="btn" href="#booking">Plan your visit ↗</a></div><div class="footer-grid"><div><a class="brand" href="#home">MAISON<span>AURELLE.</span></a><p>A wellness house in Dubai, dedicated to considered care and personal rituals.</p></div><div><h3>Explore</h3><a href="#treatments">Treatment edit</a><a href="#concierge">Wellness concierge</a><a href="#shop">The boutique</a><a href="#gifts">Gift vouchers</a></div><div><h3>Your visit</h3><a href="#booking">Reservations</a><a href="#membership">Aurelle Privé</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Dubai%2C%20UAE">Dubai area map</a><a href="admin.html">Management access</a></div><div><h3>Opening hours</h3><p>Monday – Saturday<br/>09:00 – 21:00</p><p>Sunday<br/>10:00 – 20:00</p><p>Dubai, United Arab Emirates</p></div></div><div class="footer-bottom"><span>© Maison Aurelle · Portfolio concept</span><a href="https://projects.auriacoresolns.com/contact.html">Auriacore Solutions</a><a href="#home">Back to top ↑</a></div><div class="resource-links"><a download="" href="docs/user-guide.pdf">Download user guide (PDF)</a><a href="privacy.html">Privacy</a><a href="https://projects.auriacoresolns.com/contact.html" rel="noopener" target="_blank">Contact Auriacore Solutions</a></div></footer><script src="assets/app.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dragonwilds Dedicated Server Manager - Windows Server Setup Companion</title>
+<meta name="description" content="Dragonwilds Dedicated Server Manager is a Windows companion project for RuneScape: Dragonwilds, focused on dedicated server setup and configuration. Visit the release page to download the application.">
+<meta name="keywords" content="configuration, dedicated-server, desktop-app, game-companion, runescape-dragonwilds, server-management, windows">
+<meta name="author" content="dragonwilds-dedicated-server-manager">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dragonwilds Dedicated Server Manager - Windows Server Setup Companion">
+<meta property="og:description" content="A Windows companion project for RuneScape: Dragonwilds, focused on dedicated server setup and configuration. Use the release page to download the application.">
+<meta property="og:url" content="https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases">
+<meta property="og:site_name" content="dragonwilds-dedicated-server-manager">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dragonwilds Dedicated Server Manager - Windows Server Setup Companion">
+<meta name="twitter:description" content="A Windows companion project for RuneScape: Dragonwilds, focused on dedicated server setup and configuration. Use the release page to download the application.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "dragonwilds-dedicated-server-manager",
+  "description": "Dragonwilds Dedicated Server Manager is a Windows companion project for RuneScape: Dragonwilds, focused on dedicated server setup and configuration. Explore its documentation and packaged release.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows",
+  "url": "https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases",
+  "keywords": "configuration, dedicated-server, desktop-app, game-companion, runescape-dragonwilds, server-management, windows"
+}
+</script>
+<style>
+  :root {
+    --page-bg: #f6f8fc;
+    --card-bg: #ffffff;
+    --ink: #0f172a;
+    --body: #374151;
+    --muted: #5b6474;
+    --line: #e5e7eb;
+    --accent: #315efb;
+    --accent-soft: #eef2ff;
+    --radius-xl: 26px;
+    --radius-lg: 18px;
+    --shadow: 0 18px 45px rgba(15, 23, 42, 0.09);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(circle at top left, rgba(49, 94, 251, 0.10), transparent 34rem),
+      radial-gradient(circle at top right, rgba(124, 58, 237, 0.08), transparent 30rem),
+      var(--page-bg);
+    color: var(--body);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+
+  main {
+    width: min(100%, 1040px);
+    margin: 0 auto;
+    padding: 52px 22px 76px;
+  }
+
+  h1 {
+    margin: 0;
+    color: var(--ink);
+    font-size: clamp(2.1rem, 5vw, 3.7rem);
+    line-height: 1.06;
+    letter-spacing: -0.045em;
+    font-weight: 800;
+  }
+
+  h2 {
+    margin: 0 0 16px;
+    color: var(--ink);
+    font-size: clamp(1.5rem, 3vw, 2.05rem);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+
+  h3 {
+    margin: 0 0 7px;
+    color: var(--ink);
+    font-size: 1.06rem;
+    line-height: 1.35;
+  }
+
+  p {
+    margin: 0 0 15px;
+    color: var(--body);
+    font-size: 1.03rem;
+  }
+
+  .lead {
+    max-width: 820px;
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: clamp(1.08rem, 2vw, 1.23rem);
+    line-height: 1.72;
+  }
+
+  .muted {
+    color: var(--muted);
+    font-size: 0.96rem;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 54px;
+    padding: 16px 26px;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 1.02rem;
+    line-height: 1.2;
+    text-decoration: none;
+    box-shadow: 0 14px 30px rgba(49, 94, 251, 0.24);
+    transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+  }
+
+  .button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.03);
+    box-shadow: 0 18px 38px rgba(49, 94, 251, 0.30);
+  }
+
+  .button:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: 4px;
+  }
+
+  .top-badge-wrap {
+    margin: 30px 0 10px;
+  }
+
+  .top-badge {
+    padding: 18px 30px;
+    font-size: 1.08rem;
+    border: 1px solid rgba(255, 255, 255, 0.34);
+  }
+
+  section {
+    margin-top: 36px;
+    padding: clamp(22px, 4vw, 34px);
+    background: var(--card-bg);
+    border: 1px solid rgba(226, 232, 240, 0.92);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow);
+  }
+
+  .download-section {
+    background:
+      linear-gradient(135deg, rgba(49, 94, 251, 0.07), rgba(124, 58, 237, 0.07)),
+      #ffffff;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(228px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+  }
+
+  .card {
+    padding: 20px;
+    background: #fbfcff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+
+  .card p {
+    margin-bottom: 0;
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+
+  ul, ol {
+    margin: 12px 0 16px;
+    padding-left: 24px;
+  }
+
+  li {
+    margin-bottom: 10px;
+    color: var(--body);
+    font-size: 1.02rem;
+  }
+
+  .faq-item {
+    padding: 18px 0 15px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .faq-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .faq-item h3 {
+    margin-bottom: 6px;
+  }
+
+  .faq-item p {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: var(--accent);
+  }
+
+  @media (max-width: 620px) {
+    main {
+      padding: 38px 16px 58px;
+    }
+
+    section {
+      margin-top: 28px;
+    }
+
+    .button {
+      width: 100%;
+      padding-left: 18px;
+      padding-right: 18px;
+      text-align: center;
+    }
+
+    .top-badge {
+      font-size: 1rem;
+    }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1 style="max-width: 980px;">🐉 dragonwilds-dedicated-server-manager - Simplify Your Dragonwilds Server Setup</h1>
+  <p class="lead">Dragonwilds Dedicated Server Manager is a Windows companion project for RuneScape: Dragonwild</p>
+
+  <div class="top-badge-wrap">
+    <a class="button top-badge" href="https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases" style="background: linear-gradient(135deg, #16a34a, #0ea5e9); box-shadow: 0 14px 30px rgba(14, 165, 233, 0.28);">📥 Download Dragonwilds Server Manager</a>
+  </div>
+  <p class="muted">Visit this link to download the application.</p>
+
+  <section id="about">
+    <h2>✨ What This Application Does</h2>
+    <p>Running a game server for RuneScape: Dragonwilds usually means editing files, remembering settings, and hoping nothing breaks. Dragonwilds Dedicated Server Manager is a Windows desktop companion that brings those pieces together in one friendly window. Instead of hunting through folders, you open the app, adjust the options you care about, and let it keep track of the details.</p>
+    <p>This project is built for players who want to host a world for friends without becoming server administrators. Everything is presented in plain language, with sensible defaults already filled in so you can start quickly and fine-tune later.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>🎛️ Setup Made Simple</h3>
+        <p>Configure your dedicated server through a clear desktop interface instead of a wall of text files.</p>
+      </div>
+      <div class="card">
+        <h3>🧩 Centralized Settings</h3>
+        <p>Keep server configuration in one place so changes are easy to find, review, and adjust.</p>
+      </div>
+      <div class="card">
+        <h3>🪟 Windows Friendly</h3>
+        <p>Designed for Windows desktops, so it fits naturally alongside the game you already play.</p>
+      </div>
+      <div class="card">
+        <h3>📚 Documentation Included</h3>
+        <p>The repository ships with guidance to help you understand each option before you change it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="download-section">
+    <h2>📥 Download and Setup</h2>
+    <p>Getting the application takes one straightforward step. Visit the official release page using the button below. That page is the only place you should download from, because it always points to the current packaged release.</p>
+    <p><a class="button" href="https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases" style="background: linear-gradient(135deg, #7c3aed, #db2777); box-shadow: 0 14px 30px rgba(124, 58, 237, 0.28);">🚀 Go to the Release Page</a></p>
+    <p class="muted">Visit this link to download the application.</p>
+
+    <h3 style="margin-top: 26px;">Step-by-Step for First-Time Users</h3>
+    <ol>
+      <li><strong>Open the release page.</strong> Click the button above, or copy the address into your browser. It opens the official release area for this project.</li>
+      <li><strong>Choose the newest release.</strong> Releases are listed with the most recent at the top. Pick the latest one so you get the current version.</li>
+      <li><strong>Download the release file.</strong> Look under the release assets and save the file to a folder you can find again, such as Downloads or Desktop.</li>
+      <li><strong>If the download is compressed, extract it.</strong> A compressed file cannot be used until it is unpacked. Right-click it and choose Extract All, then confirm the destination folder.</li>
+      <li><strong>Run the application.</strong> Open the extracted folder and double-click the application file. If Windows shows a security prompt, choose the option that lets you continue, since you downloaded it yourself from the official page.</li>
+      <li><strong>Allow it through Windows security if asked.</strong> A blue or yellow window may appear asking whether to allow the app to run. Confirm to continue launching it.</li>
+      <li><strong>Start configuring.</strong> Once the window opens, you can begin setting up your dedicated server options.</li>
+    </ol>
+    <p>Keep the folder where you extracted the application in a permanent location. Moving or deleting it later can stop the app from launching, and keeping it in place makes future updates easier.</p>
+  </section>
+
+  <section id="requirements">
+    <h2>🖥️ Before You Begin</h2>
+    <p>These are the general conditions for a smooth first launch. You do not need to install extra developer tools or understand command-line instructions.</p>
+    <ul>
+      <li>A Windows computer, ideally running Windows 10 or Windows 11.</li>
+      <li>An account with permission to install and run applications on the computer you are using.</li>
+      <li>Enough free disk space for the application plus your server files.</li>
+      <li>A stable internet connection for the initial download.</li>
+      <li>A copy of RuneScape: Dragonwilds available for the machine that will host the world.</li>
+    </ul>
+    <p>If you plan to let friends connect from outside your home network, you may also need access to your router settings. That part is covered in general terms further down, but it is not required for a first look at the application.</p>
+  </section>
+
+  <section id="configuration">
+    <h2>⚙️ Configuring Your Server</h2>
+    <p>The heart of this companion app is configuration. After launching, you will see options grouped by purpose. Work through them at your own pace; the app is designed so you can save your progress and return later.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>🌍 World Settings</h3>
+        <p>Name your world, choose how it should behave, and decide who is allowed to join. These are the settings most players notice first.</p>
+      </div>
+      <div class="card">
+        <h3>👥 Player Access</h3>
+        <p>Decide whether your server is open to anyone with the address or limited to people you invite.</p>
+      </div>
+      <div class="card">
+        <h3>🔒 Safety Options</h3>
+        <p>Control how much freedom players have and protect the experience you want to build together.</p>
+      </div>
+      <div class="card">
+        <h3>💾 Saving and Backups</h3>
+        <p>Keep a copy of your configuration so you can restore a working setup if something goes wrong.</p>
+      </div>
+    </div>
+    <p>A practical habit is to change one group of settings at a time, then start the server and check that everything still works. If a change causes trouble, you know exactly which option to revisit. Write down the values you settle on, or keep a note in the app, so rebuilding later is painless.</p>
+    <p>When you are satisfied with the configuration, save it before closing the window. Unsaved changes are the most common reason a setting appears not to work, so save early and save often.</p>
+  </section>
+
+  <section id="troubleshooting">
+    <h2>🛠️ Common Problems and Fixes</h2>
+    <div class="faq-item">
+      <h3>The download will not start</h3>
+      <p>Refresh the release page and try again. Some browsers block downloads until you confirm them; look for a small notification near the address bar and allow the file.</p>
+    </div>
+    <div class="faq-item">
+      <h3>The application will not open</h3>
+      <p>Confirm you extracted the file before running it. Files still inside a compressed archive cannot launch properly. Also make sure you are opening the application file rather than a documentation file.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Windows shows a security warning</h3>
+      <p>This is common for smaller projects. Check that the file came from the official release page, then choose the option to continue running it.</p>
+    </div>
+    <div class="faq-item">
+      <h3>My settings did not stick</h3>
+      <p>Use the save option before closing. If the window closed unexpectedly, reopen the app, reapply the change, and save again.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Friends cannot connect</h3>
+      <p>Check that the server is actually running, that the address was shared correctly, and that your home network is allowing the connection through. Router configuration is outside what this companion app controls.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>❓ Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <h3>Do I need programming experience?</h3>
+      <p>No. The application is built for regular players who want to host a world for friends, and all guidance is written in everyday language.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Is this the game itself?</h3>
+      <p>No. It is a companion tool for dedicated server setup and configuration alongside RuneScape: Dragonwilds. You still need the game to play.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Where should I always download from?</h3>
+      <p>Only from the official release page linked on this page. Avoid copying files from other sources, since they may be out of date.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does it work on Mac or Linux?</h3>
+      <p>The project is aimed at Windows desktops. Other systems are not the intended environment.</p>
+    </div>
+    <div class="faq-item">
+      <h3>What if I make a mistake in the settings?</h3>
+      <p>Nothing is permanent. Reopen the configuration area, adjust the option, and save again. Keeping a backup of a working configuration saves time if you experiment a lot.</p>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>📖 Documentation and Help</h2>
+    <p>The repository holds the project documentation, which explains what each configuration area does and how the pieces fit together. Read it alongside the application window for the clearest picture. If you are unsure about an option, leave it at its default until you have a reason to change it.</p>
+    <p>Before asking for help, note the version you downloaded, the exact step where something went wrong, and any message that appeared on screen. Those three details solve most questions quickly.</p>
+    <p><a class="button" href="https://github.com/Daynaexpandable336/dragonwilds-dedicated-server-manager/releases" style="background: linear-gradient(135deg, #f59e0b, #ef4444); box-shadow: 0 14px 30px rgba(239, 68, 68, 0.26);">📥 Visit the Release Page</a></p>
+    <p class="muted">Visit this link to download the application.</p>
+  </section>
+</main>
+</body>
+</html>
