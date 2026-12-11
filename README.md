@@ -1,2 +1,2 @@
-# maisonaurelle.github.io
-Luxury wellness and commerce platform featuring intelligent treatment recommendations, personalized reservations, online boutique, gift vouchers and membership management. Luxury beauty and wellness experiences combining personalized treatments, premium products and exclusive membership services.
+# Maison Aurelle
+Upload all files at the repository root of maisonaurelle.github.io. Enable GitHub Pages from main / root. Management password: AurelleAccess2027. Use the same browser for public and management workflows. Records are localStorage only. Concierge uses rules, not an AI model. WhatsApp buttons copy messages for manual sending; no recipient is configured. No real payments, secure login, shared database or real personal data. Dubai map is an area reference, not a verified business address. Images are cropped from the generated concept artwork. Developer: Chris Benjamin Asianzu / Auriacore Solutions / chris@auriacoresolns.com.
